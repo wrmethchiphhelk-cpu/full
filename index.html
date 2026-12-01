@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="คลังความรู้พฤกษศาสตร์ เรียนรู้โครงสร้าง การดำรงชีวิต และความหลากหลายของพืช"
+    />
+    <title>พฤกษศาสตร์ | คลังความรู้เรื่องพืช</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#app">ข้ามไปยังเนื้อหาหลัก</a>
+    <header>
+      <div class="bar">
+        <a class="logo" href="#home" data-go="home" aria-label="กลับสู่หน้าแรก">
+          <img
+            class="brand-icon"
+            src="images/botany-logo.png"
+            alt="Botany"
+            width="72"
+            height="72"
+          />
+          พฤกษศาสตร์
+        </a>
+        <nav id="nav" aria-label="เมนูหลัก"></nav>
+      </div>
+    </header>
+    <main id="app" tabindex="-1" aria-busy="true"><p>กำลังโหลด…</p></main>
+    <footer class="mut np" aria-label="ข้อมูลเว็บไซต์">
+      <p>คลังความรู้พฤกษศาสตร์ · เนื้อหาใช้เพื่อการศึกษา</p>
+      <p>ควรตรวจสอบข้อมูลกับแหล่งอ้างอิงทางวิชาการ</p>
+      <p class="visitor-count" aria-live="polite">
+        ออนไลน์ขณะนี้ <strong id="visitors-online">—</strong> คน
+        <span aria-hidden="true">·</span>
+        ผู้เข้าชมสะสม <strong id="visitors-total">—</strong> คน
+        <span id="visitor-status">กำลังเชื่อมต่อ…</span>
+      </p>
+    </footer>
+    <div id="toast" role="status"></div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

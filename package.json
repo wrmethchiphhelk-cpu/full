@@ -1,0 +1,15 @@
+{
+  "name": "botany-learning-mysql",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Botany learning site with a MySQL database",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.14.0"
+  }
+}
